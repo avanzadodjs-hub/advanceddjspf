@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdvancedDJs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #222;
+      background: linear-gradient(-45deg, #ffffff, #e3f2fd, #f1f1f1);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+    }
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+    h1, h2, p { margin: 0 0 15px; text-align: center; }
+    h1 { font-size: 3em; font-weight: 700; animation: fadeInDown 1.5s ease; }
+    h2 { font-size: 2em; font-weight: 600; margin-top: 40px; }
+    p { font-size: 1.1em; line-height: 1.6; max-width: 800px; margin: 0 auto 20px; }
+    .hero { padding: 80px 20px; text-align: center; }
+    .hero p { font-size: 1.3em; font-style: italic; animation: fadeInUp 2s ease; }
+    @keyframes fadeInDown { from {opacity: 0; transform: translateY(-20px);} to {opacity: 1; transform: translateY(0);} }
+    @keyframes fadeInUp { from {opacity: 0; transform: translateY(20px);} to {opacity: 1; transform: translateY(0);} }
+    .music { text-align: center; padding: 40px 20px; }
+    audio { margin-top: 15px; width: 90%; max-width: 500px; }
+    .contact { text-align: center; padding: 50px 20px; }
+    .btn {
+      display: inline-block; margin: 10px; padding: 15px 30px;
+      font-size: 1.1em; font-weight: 600; color: #fff; border: none;
+      border-radius: 10px; cursor: pointer; text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover { transform: translateY(-4px); box-shadow: 0px 4px 15px rgba(0,0,0,0.2); }
+    .whatsapp { background: #25d366; }
+    .email { background: #e53935; }
+    .instagram { background: linear-gradient(45deg, #fd1d1d, #e1306c, #833ab4); }
+    @media (max-width: 768px) {
+      h1 { font-size: 2.2em; }
+      h2 { font-size: 1.6em; }
+      p { font-size: 1em; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>AdvancedDJs</h1>
+    <p>"Donde la música y el estilo se encuentran"</p>
+  </section>
+  <section class="about">
+    <h2>Sobre Nosotros</h2>
+    <p>Soy DJ apasionado por crear experiencias únicas donde la música y el estilo se encuentran. Mi especialidad son los géneros Electro, Dance y Pop, que hacen vibrar cada fiesta y evento con la mejor energía.</p>
+    <p>Además, contamos con iluminación profesional con cabezales móviles y luces LED, junto a un sistema de sonido de alta calidad YAMAHA, garantizando un show completo, moderno y de alto nivel.</p>
+  </section>
+  <section class="music">
+    <h2>Nuestra Música</h2>
+    <p>Escuchá una muestra de nuestro estilo:</p>
+    <audio controls>
+      <source src="10f69a8c-1e78-4695-855c-435f4e9546a8.mp3" type="audio/mp3">
+      Tu navegador no soporta el reproductor de audio.
+    </audio>
+  </section>
+  <section class="contact">
+    <h2>Contacto</h2>
+    <a href="https://wa.me/543584820903" class="btn whatsapp">WhatsApp Cristian</a>
+    <a href="https://wa.me/543584871451" class="btn whatsapp">WhatsApp Victor</a>
+    <a href="mailto:avanzadodjs@gmail.com" class="btn email">Email</a>
+    <a href="https://instagram.com/advanceddjs" target="_blank" class="btn instagram">Instagram</a>
+  </section>
+</body>
+</html>
